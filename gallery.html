@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Blackpink</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #000, #ff69b4);
+      color: white;
+      text-align: center;
+    }
+    header {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 20px;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff69b4;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 40px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 20px rgba(255, 105, 180, 0.7);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </header>
+
+  <h1>GALLERY</h1>
+  <div class="gallery">
+    <img src="Blackpink_10.jpg" alt="Blackpink 10">
+    <img src="Blackpink_11.jpg" alt="Blackpink group 11">
+    <img src="Blackpink_7.jpg" alt="Blackpink group 7">
+    <img src="Rose_3.jpg" alt="Blackpink 3">
+    <img src="Blackpink_9.jpg" alt="Blackpink 9">
+    <img src="Jennie_2.jpeg" alt="Blackpink 2">
+    <img src="Blackpink_8.jpg" alt="Blackpink 8">
+    <img src="Lisa_4.jpg" alt="Blackpink 4">
+    <img src="Blackpink how u like that_6.jpg" alt="Blackpink 6">
+    <img src="Jisoo_1.jpg" alt="Blackpink 1">
+    <img src="Blackpink arena tour_5.jpg" alt="Blackpink group 5">
+  </div>
+
+</body>
+</html>
